@@ -2,6 +2,6 @@
 
 What I learn each day of the course: one note a day, in notes/.
 
- ## Contributors
+## Contributors
 
- - tombar2
+- TomBar2
